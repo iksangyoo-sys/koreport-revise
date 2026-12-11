@@ -19,6 +19,6 @@ Claude Code, Codex, Cursor 등 Agent Skills를 지원하는 도구에서 쓸 수
 ## 구성
 
 - `SKILL.md` — 교정 절차와 산출 형식
-- `references/` — 교정 사례집(장 성격별 체크리스트), 헤드라인·묶고–풀기, 논리, 문장 간결·정확, 독자 관점, 퇴고 일반론
+- `references/` — 교정 사례집(장 성격별 체크리스트), 헤드라인·묶고–풀기, 논리, 문장 간결·정확, 독자 관점, 퇴고 일반론, 안내문·가정통신문 지침
 
 교정 원칙의 출처는 koreport 방법론(『결정을 이끄는 보고』)과 사내 보고서 첨삭 기록입니다. 장 단위 첨삭 원문 사례집은 사내 자료라 이 공개판에는 없습니다. 회사 양식 PPT로 다시 그리는 일은 [koreport-skill](https://github.com/iksangyoo-sys/koreport-skill)이 맡습니다.
